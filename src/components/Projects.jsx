@@ -16,8 +16,8 @@ export default function Projects() {
         "• Applied gradient text, hover effects, and floating background animations for an engaging user experience.\n" +
         "• Optimized website performance and accessibility for faster load times and better SEO.\n" +
         "• Deployed the website live using Vercel for easy sharing and portfolio showcasing.",
-      github: "#",
-      demo: "#",
+      github: "https://github.com/vallakatinandu/Portfolio",
+      demo: "https://portfolio-beige-alpha-4r2tewns3f.vercel.app/",
       image: Portfolio,
       colorFrom: "emerald",
       colorTo: "green",
