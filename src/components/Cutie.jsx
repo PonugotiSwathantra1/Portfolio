@@ -1,17 +1,17 @@
 import { FaReact, FaNode, FaDatabase, FaJsSquare } from "react-icons/fa";
-import Resume from "../assets/resume/ResFinal.pdf";
+import Resume from "../assets/resume/Swathantra_resume.pdf";
 import { FaHtml5, FaCss3Alt, FaGit, FaBootstrap } from "react-icons/fa";
 import { SiTailwindcss, SiMongodb, SiMysql, SiExpress } from "react-icons/si";
+import ProfilePic from "../assets/Images/swa.jpg"; // <-- Add your profile photo
 
-import ProfilePic from "../assets/Images/Nandupic.jpeg"; // <-- Add your profile photo
-
-export default function Hero() {
+export default function Cutie() {
   const techIcons = [
     FaReact,
     FaNode,
     FaDatabase,
     FaJsSquare,
     FaHtml5,
+
     FaCss3Alt,
     FaGit,
     FaBootstrap,
@@ -29,7 +29,8 @@ export default function Hero() {
     >
       {/* Floating background circles */}
       <div className="absolute top-0 left-0 w-full h-full pointer-events-none">
-        <div className="absolute w-72 h-72 bg-emerald-200 rounded-full -top-20 -left-20 opacity-40 animate-spin-slow"></div>
+        <div className="absolute w-72 h-72 bg-emerald-200 rounded-full -to
+        p-20 -left-20 opacity-40 animate-spin-slow"></div>
         <div className="absolute w-60 h-60 bg-blue-200 rounded-full -bottom-16 -right-16 opacity-40 animate-spin-slow"></div>
       </div>
 
@@ -41,7 +42,7 @@ export default function Hero() {
       />
 
       {/* Heading */}
-      <h1 className="text-5xl font-bold mb-4 slide-up">Hi, I'm Nandu 👋</h1>
+      <h1 className="text-5xl font-bold mb-4 slide-up">Hi, I'm Swathantra Rao Ponugoti 👋</h1>
 
       {/* Subheading */}
       <p className="text-xl text-gray-700 mb-6 fade-in">
@@ -72,7 +73,7 @@ export default function Hero() {
       <div className="flex gap-4 fade-in">
         <a
           href={Resume}
-          download="Nandu_Resume.pdf"
+          download="src\assets\resume\Swathantra_resume.pdf"
           className="bg-emerald-500 hover:bg-emerald-600 text-white px-6 py-3 rounded-lg shadow-lg hover:scale-105 transition-transform duration-200"
         >
           Download Resume

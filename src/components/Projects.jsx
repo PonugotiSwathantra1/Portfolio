@@ -16,34 +16,34 @@ export default function Projects() {
         "• Applied gradient text, hover effects, and floating background animations for an engaging user experience.\n" +
         "• Optimized website performance and accessibility for faster load times and better SEO.\n" +
         "• Deployed the website live using Vercel for easy sharing and portfolio showcasing.",
-      github: "https://github.com/vallakatinandu/Portfolio",
-      demo: "https://portfolio-beige-alpha-4r2tewns3f.vercel.app/",
+      // github: "https://github.com/vallakatinandu/Portfolio",
+      // demo: "https://portfolio-beige-alpha-4r2tewns3f.vercel.app/",
       image: Portfolio,
       colorFrom: "emerald",
       colorTo: "green",
     },
     {
-      title: "Student Authentication System",
+      title: "FairNeft–Fintech Application",
       description:
-        "• Developed a secure login, logout, and registration system for students using Node.js, Express.js, and MongoDB.\n" +
-        "• Implemented authentication and authorization using JWT and cookies.\n" +
-        "• Built RESTful APIs for user management and session handling.\n" +
-        "• Strengthened backend security with password hashing and token validation.",
-      github: "https://github.com/vallakatinandu/Login",
-      demo: "https://login-orpin-three.vercel.app",
+        "• Built scalable Angular components to support core features of the loan application system.\n" +
+        "• Applied Boot strap and Material UI to ensure a responsive and consisten design across devices.\n" +
+        "• Integrated APIs for dynamic loan data rendering and user interaction.\n" +
+        "• Worked closely with backend developers to ensure API compatibility and data accuracy. \n" ,
+      // github: "https://github.com/vallakatinandu/Login",
+      // demo: "https://login-orpin-three.vercel.app",
       image: Student,
       colorFrom: "blue",
       colorTo: "cyan",
     },
     {
-      title: "IFIN - Global Recruitment Management Platform",
+      title: "Ifin Global",
       description:
-        "• Developed modules for job posting, job template creation, candidate onboarding, and interview process management.\n" +
-        "• Implemented reusable UI components to improve consistency and reduce development time.\n" +
+        "• Developed responsive and interactive web pages to display real-time information about doctors and hospital departments.\n" +
+        "• Designed reusable React components to ensure a consistent UIacross different sections of the application.\n" +
         "• Integrated RESTful APIs for candidate-job mapping and application workflows.\n" +
-        "• Optimized UI for recruiters and candidates, improving usability and efficiency.",
-      github: "https://github.com/elberttech/IFIN-Global-App",
-      demo: "https://ifinglobalapp.mpkun.com/",
+        "• Integrated RESTful API and display dynamic content such as doctor availability, specialization, and department details..",
+      // github: "https://github.com/elberttech/IFIN-Global-App",
+      // demo: "https://ifinglobalapp.mpkun.com/",
       image: Ifin,
       colorFrom: "purple",
       colorTo: "pink",

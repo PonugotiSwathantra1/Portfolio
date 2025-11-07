@@ -19,7 +19,7 @@ export default function Footer() {
 
       {/* Footer content */}
       <div className="relative z-10 text-center text-gray-700">
-        <p>© {new Date().getFullYear()} Nandu. All Rights Reserved.</p>
+        <p>© {new Date().getFullYear()} Swathantra. All Rights Reserved.</p>
       </div>
     </footer>
   );

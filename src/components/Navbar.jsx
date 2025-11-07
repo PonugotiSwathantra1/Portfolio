@@ -3,8 +3,8 @@ export default function Navbar() {
     <nav className="fixed top-0 left-0 w-full bg-white/90 backdrop-blur-md shadow-lg z-50 border-b border-gray-200">
       <div className="container mx-auto flex justify-between items-center py-4 px-6">
         {/* Logo / Name */}
-        <h1 className="text-2xl font-extrabold text-emerald-600 hover:text-emerald-700 transition-colors duration-300 cursor-pointer">
-          Nandu Vallakati
+        <h1 className="text-2xl font-bold text-black-600 hover:text-black-700 transition-colors duration-300 cursor-pointer">
+          Swathantra Rao Ponugoti
         </h1>
 
         {/* Navigation Links */}

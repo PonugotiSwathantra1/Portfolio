@@ -52,9 +52,9 @@ export default function Contact() {
       className="scroll-mt-20 py-20 bg-gradient-to-br from-emerald-100 via-blue-100 to-purple-100 relative overflow-hidden"
     >
       <div className="absolute top-0 left-0 w-full h-full pointer-events-none">
-        <div className="absolute w-72 h-72 bg-emerald-200 rounded-full -top-20 -left-20 opacity-40 animate-spin-slow"></div>
-        <div className="absolute w-60 h-60 bg-blue-200 rounded-full -bottom-16 -right-16 opacity-40 animate-spin-slow"></div>
-        <div className="absolute w-40 h-40 bg-purple-200 rounded-full top-1/3 right-10 opacity-30 animate-spin-slow"></div>
+        <div className="absolute w-72 h-72  rounded-full -top-20 -left-20 opacity-40 animate-spin-slow"></div>
+        <div className="absolute w-60 h-60 rounded-full -bottom-16 -right-16 opacity-40 animate-spin-slow"></div>
+        <div className="absolute w-40 h-40  rounded-full top-1/3 right-10 opacity-30 animate-spin-slow"></div>
       </div>
 
       <div className="container mx-auto px-6 text-center relative z-10">
